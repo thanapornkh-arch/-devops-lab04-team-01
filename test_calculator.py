@@ -1,5 +1,5 @@
 import unittest 
-from calculator import add, subtract, multiply, divide, power 
+from calculator import add, subtract, multiply, divide, power, modulo
  
 class TestCalculator(unittest.TestCase): 
     def test_add(self): 
@@ -15,9 +15,17 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(divide(6, 3), 2) 
         with self.assertRaises(ValueError): 
             divide(1, 0) 
+            
+    def test_modulo(self):
+        self.assertEqual(modulo(7, 3), 1)
  
     def test_power(self): 
         self.assertEqual(power(2, 3), 8) 
- 
+        
+    def test_modulo(self):
+        self.assertEqual(modulo(10, 4), 2)
+        
+
 if __name__ == "__main__": 
     unittest.main() 
+
