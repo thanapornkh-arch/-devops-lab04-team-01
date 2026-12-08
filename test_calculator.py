@@ -17,7 +17,7 @@ class TestCalculator(unittest.TestCase):
             divide(1, 0) 
  
     def test_modulo(self):
-        self.assertEqual(modulo(7, 3), 1) 
+        self.assertEqual(modulo(7, 3), 1)
  
 if __name__ == "__main__": 
     unittest.main() 
